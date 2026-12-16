@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:"
+    />
+    <link rel="icon" href="data:," />
+    <title>Сравнение предложений по ИТ-аутстаффингу · Firecode</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        color: #192637;
+        background: #f3f5f7;
+        font:
+          16px/1.48 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 1120px;
+        padding: 32px 26px;
+        margin: auto;
+      }
+      header,
+      footer,
+      .row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      header {
+        border-bottom: 1px solid #d5dce1;
+        padding-bottom: 18px;
+      }
+      header b {
+        font-size: 20px;
+        letter-spacing: -0.7px;
+      }
+      b i {
+        color: #c9302c;
+        font-style: normal;
+      }
+      small,
+      footer,
+      .muted,
+      label {
+        color: #536376;
+        font-size: 14px;
+      }
+      h1 {
+        font-size: clamp(28px, 4vw, 46px);
+        margin: 24px 0 8px;
+        line-height: 1.13;
+        letter-spacing: -0.04em;
+      }
+      p {
+        margin: 6px 0 18px;
+        max-width: 83ch;
+      }
+      section {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+        margin: 22px 0;
+      }
+      article,
+      .sheet {
+        border: 1px solid #dce1e6;
+        background: white;
+        border-radius: 15px;
+        overflow: hidden;
+      }
+      article {
+        padding: 18px;
+      }
+      article:last-child {
+        background: #152638;
+        color: white;
+      }
+      article:last-child small {
+        color: #bbcbdc;
+      }
+      strong {
+        display: block;
+        font-size: clamp(21px, 3vw, 32px);
+        font-variant-numeric: tabular-nums;
+        letter-spacing: -0.04em;
+        margin: 4px 0;
+      }
+      h2 {
+        font-size: 18px;
+        margin: 0;
+      }
+      .row {
+        padding: 16px 18px;
+      }
+      button {
+        color: #174467;
+        background: white;
+        border: 1px solid #c9d3dd;
+        cursor: pointer;
+        border-radius: 8px;
+        font: inherit;
+        font-size: 14px;
+        font-weight: 600;
+        padding: 8px 11px;
+      }
+      button:hover {
+        background: #edf4fc;
+      }
+      button:focus-visible,
+      input:focus-visible {
+        outline: 2px solid #1666a6;
+      }
+      input {
+        font: inherit;
+        border: 1px solid #cbd4df;
+        min-width: 0;
+        width: 100%;
+        padding: 8px 5px;
+        border-radius: 7px;
+        text-align: right;
+        font-variant-numeric: tabular-nums;
+      }
+      input:invalid {
+        border-color: #b52832;
+        background: #fff2f1;
+      }
+      input[type='number'] {
+        appearance: textfield;
+        -moz-appearance: textfield;
+      }
+      input::-webkit-inner-spin-button {
+        appearance: none;
+      }
+      input[type='text'] {
+        text-align: left;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        min-width: 850px;
+        table-layout: fixed;
+      }
+      td,
+      th {
+        padding: 10px 6px;
+        text-align: right;
+        border-top: 1px solid #e6ebef;
+        font-size: 14px;
+      }
+      td {
+        font-variant-numeric: tabular-nums;
+      }
+      th {
+        background: #f6f8fa;
+        font-weight: 550;
+        color: #445668;
+      }
+      th:first-child,
+      td:first-child {
+        width: 17%;
+        text-align: left;
+        padding-left: 14px;
+      }
+      td:last-child,
+      th:last-child {
+        width: 46px;
+        padding-right: 10px;
+      }
+      .x {
+        padding: 5px 8px;
+        border-color: transparent;
+        font-size: 17px;
+      }
+      td:nth-child(3),
+      td:nth-child(6) {
+        border-left: 2px solid #e6ebef;
+      }
+      th:nth-child(3),
+      th:nth-child(4),
+      th:nth-child(5) {
+        background: #e8f4f3;
+      }
+      th:nth-child(6),
+      th:nth-child(7),
+      th:nth-child(8) {
+        background: #edf0fb;
+      }
+      td:nth-child(5),
+      td:nth-child(8),
+      th:nth-child(5),
+      th:nth-child(8) {
+        width: 12%;
+      }
+      .sc {
+        overflow: auto;
+      }
+      #note {
+        margin: 12px 0 6px;
+        color: #29486b;
+      }
+      details {
+        margin-top: 22px;
+      }
+      summary {
+        cursor: pointer;
+        font-weight: 650;
+      }
+      footer {
+        margin-top: 24px;
+        border-top: 1px solid #d5dce1;
+        padding-top: 16px;
+      }
+      a {
+        color: #18578a;
+      }
+      .buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      @media (max-width: 720px) {
+        main {
+          padding: 16px 12px;
+        }
+        section {
+          grid-template-columns: 1fr 1fr;
+          gap: 7px;
+        }
+        article {
+          padding: 12px;
+        }
+        article:last-child {
+          grid-column: 1/-1;
+        }
+        .row {
+          padding: 12px;
+        }
+        header small {
+          font-size: 12px;
+        }
+        td:first-child,
+        th:first-child {
+          position: sticky;
+          left: 0;
+          background: #f7fafc;
+          box-shadow: 2px 0 3px #0001;
+        }
+        .sc {
+          border-right: 4px solid #dee5ec;
+        }
+      }
+      @media print {
+        body {
+          background: white;
+        }
+        main {
+          padding: 0;
+        }
+        button,
+        .buttons {
+          display: none;
+        }
+        table {
+          min-width: 0;
+        }
+        input,
+        td,
+        th {
+          font-size: 11px;
+          padding: 3px;
+        }
+        article:last-child,
+        article:last-child small {
+          background: white;
+          color: #192637;
+        }
+        .sc {
+          overflow: visible;
+        }
+        section {
+          grid-template-columns: repeat(3, 1fr);
+        }
+        article:last-child {
+          grid-column: auto;
+        }
+        strong {
+          font-size: 19px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <b>Fire<i>code</i>　/　IT Outstaffing Kit</b><small>01　·　Сравнение предложений</small>
+      </header>
+      <h1>Сколько стоит команда на месяц?</h1>
+      <p>
+        Введите часы на одного человека по каждой роли, ставку и минимальную оплачиваемую
+        загрузку у двух подрядчиков. Расчёт одинаков для обоих вариантов.
+      </p>
+      <small id="state">Учебные значения, не тарифы Firecode. Можно заменить своими.</small>
+      <section aria-live="polite">
+        <article>Подрядчик А<strong id="totalA">—</strong><small id="hoursA"></small></article>
+        <article>Подрядчик Б<strong id="totalB">—</strong><small id="hoursB"></small></article>
+        <article>
+          <span id="winner">Разница</span><strong id="diff">—</strong><small id="base"></small>
+        </article>
+      </section>
+      <div class="sheet">
+        <div class="row">
+          <h2>План загрузки</h2>
+          <div class="buttons">
+            <button id="empty">С чистого листа</button
+            ><button id="demo">Загрузить пример</button>
+          </div>
+        </div>
+        <div class="sc">
+          <table aria-label="Роли и ставки двух подрядчиков">
+            <thead>
+              <tr>
+                <th>Роль</th>
+                <th>План, ч</th>
+                <th>А, ₽/ч</th>
+                <th>А, мин. ч</th>
+                <th>А, ₽</th>
+                <th>Б, ₽/ч</th>
+                <th>Б, мин. ч</th>
+                <th>Б, ₽</th>
+                <th aria-label="Удаление"></th>
+              </tr>
+            </thead>
+            <tbody id="roles"></tbody>
+          </table>
+        </div>
+        <div class="row">
+          <button id="add">＋ Добавить роль</button>
+          <div class="buttons">
+            <button id="export">Скачать CSV</button><button id="print">Печать / PDF</button>
+          </div>
+        </div>
+      </div>
+      <p id="note" role="status"></p>
+      <p class="muted">
+        Мин. ч — сколько часов нужно оплатить за месяц даже при меньшей загрузке. Введите 0,
+        если минимума нет. Для двух специалистов заведите две строки. Удалите строку, если
+        специалиста не подключаете.
+      </p>
+      <details>
+        <summary>Как проверить результат</summary>
+        <p>
+          Стоимость строки = ставка × большее из двух чисел (план часов, договорный минимум).
+          Сумма по строкам даёт месячный бюджет. Если роль подключена даже при нулевом плане,
+          минимум сохраняется.
+        </p>
+        <p>
+          Используйте одинаковую валюту и единую базу учёта НДС. Разовые платежи, скидки, разные
+          ставки за переработку и общий минимум на команду в модели не учтены. При таких
+          условиях запросите уточнённый расчёт. Меньшая сумма сама по себе не определяет лучшего
+          поставщика.
+        </p>
+      </details>
+      <footer>
+        <span
+          >Расчёт в браузере, данные не отправляются. При закрытии страницы изменения
+          теряются.</span
+        ><a href="https://firecode.ru/outstaffing" target="_blank" rel="noopener noreferrer"
+          >Firecode ↗</a
+        >
+      </footer>
+    </main>
+    <script>
+      const $ = (id) => document.getElementById(id)
+      const demo = [
+        ['Аналитик', 40, 2000, 80, 2100, 0],
+        ['Backend', 120, 2100, 80, 2150, 0],
+        ['Frontend', 80, 1800, 80, 1850, 0],
+        ['QA', 40, 1400, 80, 1550, 0],
+      ]
+      const labels = ['Роль', 'План часов', 'Ставка А', 'Минимум А', 'Ставка Б', 'Минимум Б']
+      const fmt = (x) => x.toLocaleString('ru-RU', { maximumFractionDigits: 2 })
+      const money = (c) => fmt(c / 100) + ' ₽'
+      function add(values = ['', 0, 0, 0, 0, 0]) {
+        const tr = $('roles').insertRow()
+        values.forEach((v, i) => {
+          if (i === 4) tr.insertCell()
+          const el = document.createElement('input')
+          el.type = i ? 'number' : 'text'
+          el.value = v
+          if (i) {
+            el.min = 0
+            el.max = i === 2 || i === 4 ? 1000000 : 744
+            el.step = i === 2 || i === 4 ? 0.01 : 1
+            el.required = true
+          } else {
+            el.maxLength = 60
+            el.placeholder = 'Специалист'
+          }
+          el.setAttribute('aria-label', labels[i])
+          tr.insertCell().append(el)
+        })
+        tr.insertCell()
+        const btn = document.createElement('button')
+        btn.className = 'x'
+        btn.textContent = '×'
+        btn.setAttribute('aria-label', 'Удалить строку')
+        btn.onclick = () => {
+          tr.remove()
+          if (!$('roles').rows.length) add()
+          changed()
+        }
+        tr.insertCell().append(btn)
+      }
+      function compute([role, h, a, minA, b, minB]) {
+        const billA = Math.max(h, minA),
+          billB = Math.max(h, minB)
+        return {
+          role,
+          h,
+          a,
+          minA,
+          b,
+          minB,
+          billA,
+          billB,
+          A: billA * Math.round(a * 100),
+          B: billB * Math.round(b * 100),
+        }
+      }
+      function draw() {
+        const rows = []
+        let valid = true
+        for (const tr of $('roles').rows) {
+          const fields = [...tr.querySelectorAll('input')]
+          const ok = fields.every((x) => x.validity.valid)
+          const item = ok
+            ? compute(fields.map((f, i) => (i ? f.valueAsNumber : f.value.trim())))
+            : null
+          tr.cells[4].textContent = ok ? fmt(item.A / 100) : '—'
+          tr.cells[7].textContent = ok ? fmt(item.B / 100) : '—'
+          if (ok) rows.push(item)
+          else valid = false
+        }
+        $('export').disabled = $('print').disabled = !valid
+        if (!valid) {
+          for (const k of ['totalA', 'totalB', 'hoursA', 'hoursB', 'diff', 'base'])
+            $(k).textContent = '—'
+          $('winner').textContent = 'Проверьте ввод'
+          $('note').textContent =
+            'Заполните отмеченные поля. Часы от 0 до 744, целые. Ставка от 0 до 1 000 000 ₽, до двух знаков после запятой.'
+          return
+        }
+        const sum = (k) => rows.reduce((s, r) => s + r[k], 0),
+          A = sum('A'),
+          B = sum('B'),
+          h = sum('h')
+        for (const k of ['A', 'B']) {
+          $('total' + k).textContent = money(sum(k))
+          $('hours' + k).textContent =
+            fmt(sum('bill' + k)) +
+            ' ч к оплате · сверх плана ' +
+            fmt(sum('bill' + k) - h) +
+            ' ч'
+        }
+        $('diff').textContent = money(Math.abs(A - B))
+        $('winner').textContent =
+          A === B ? 'Бюджеты равны' : (A < B ? 'А' : 'Б') + ' дешевле на'
+        $('base').textContent = 'План на месяц · ' + fmt(h) + ' ч'
+        $('note').textContent = rows.some((r) => (!r.a && r.billA) || (!r.b && r.billB))
+          ? 'Проверьте нулевую ставку у подключённого специалиста.'
+          : 'Стоимость с учётом минимальной загрузки. Сравнивайте ставки на одинаковых условиях.'
+        return rows
+      }
+      function changed() {
+        $('state').textContent = 'Ваш расчёт · изменения остаются только в этой вкладке.'
+        draw()
+      }
+      function load(sample) {
+        $('roles').replaceChildren()
+        if (sample) {
+          demo.forEach(add)
+          $('state').textContent =
+            'Учебные значения, не тарифы Firecode. Можно заменить своими.'
+          draw()
+        } else {
+          add()
+          changed()
+        }
+      }
+      function safe(v) {
+        let s = String(v)
+        if (/^[=+@-]/.test(s.trimStart())) s = "'" + s
+        return '"' + s.replaceAll('"', '""') + '"'
+      }
+      $('export').onclick = () => {
+        const rows = draw()
+        if (!rows) return
+        const data = [
+          [
+            'Роль',
+            'План ч',
+            'А ₽/ч',
+            'А мин. ч',
+            'А оплачено ч',
+            'А ₽',
+            'Б ₽/ч',
+            'Б мин. ч',
+            'Б оплачено ч',
+            'Б ₽',
+          ],
+          ...rows.map((r) => [
+            r.role,
+            r.h,
+            r.a,
+            r.minA,
+            r.billA,
+            r.A / 100,
+            r.b,
+            r.minB,
+            r.billB,
+            r.B / 100,
+          ]),
+        ]
+        data.push([
+          'Итого',
+          ...Array.from({ length: 9 }, (_, i) =>
+            [1, 4, 5, 8, 9].includes(i + 1)
+              ? Math.round(data.slice(1).reduce((s, r) => s + r[i + 1], 0) * 100) / 100
+              : '',
+          ),
+        ])
+        const text = data
+          .map((row) =>
+            row
+              .map((v) => safe(typeof v === 'number' ? String(v).replace('.', ',') : v))
+              .join(';'),
+          )
+          .join('\r\n')
+        const link = document.createElement('a')
+        link.href = URL.createObjectURL(
+          new Blob(['\ufeff', text], { type: 'text/csv;charset=utf-8' }),
+        )
+        link.download = 'team-cost.csv'
+        link.click()
+        setTimeout(() => URL.revokeObjectURL(link.href), 1000)
+      }
+      $('print').onclick = () => window.print()
+      $('roles').oninput = changed
+      $('add').onclick = () => {
+        add()
+        changed()
+        $('roles').lastElementChild.querySelector('input').focus()
+      }
+      $('demo').onclick = () => load(true)
+      $('empty').onclick = () => load(false)
+      load(true)
+    </script>
+  </body>
+</html>

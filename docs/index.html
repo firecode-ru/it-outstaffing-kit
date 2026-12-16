@@ -1,0 +1,201 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="canonical" href="https://firecode-ru.github.io/it-outstaffing-kit/">
+<meta name="description" content="Как в Firecode проверяют опыт Java-разработчиков, QA и DevOps перед интервью с заказчиком. Пример технического отбора и сверка с первой принятой задачей.">
+<meta property="og:title" content="Методика технического отбора Firecode">
+<meta property="og:url" content="https://firecode-ru.github.io/it-outstaffing-kit/">
+<meta property="og:description" content="От первой проверки опыта до приёмки задачи. Интерактивный пример для Senior Java-разработчика."><link rel="icon" href="data:,"><title>Методика технического отбора Firecode — от заявки до первой приёмки</title><style>
+*{box-sizing:border-box}body{margin:0;color:#171924;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:#f6f7f9}header{background:radial-gradient(ellipse at 91% 104%,#691527,transparent 52%),#0a0c12;color:white}header>div,main,nav div{width:min(1120px,91%);margin:auto}header>div{padding:34px 0 42px}.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:44px;font-size:13px;color:#d9dce6;gap:12px;flex-wrap:wrap}h1,h2,h3{letter-spacing:-.036em;font-weight:630;line-height:1.13;text-wrap:balance}h1{font-size:clamp(34px,5vw,62px);max-width:970px;margin:0 0 16px}header p{font-size:19px;color:#e2dee6;margin:0;max-width:870px}header p strong{font-weight:420}nav{background:#fff;border-bottom:1px solid #dedfe4;position:sticky;top:0;z-index:5}nav div{display:flex;gap:24px;overflow:auto;white-space:nowrap;scrollbar-width:thin}nav a{font-size:14px;color:#222537;text-decoration:none;padding:17px 0;font-weight:560}nav a:hover,a,summary{color:#ab1a22;text-underline-offset:3px}section,.lead{padding:36px 0 14px;scroll-margin-top:57px;border-bottom:1px solid #dfe1e8}h2{font-size:clamp(26px,3vw,39px);margin:7px 0 22px}h3{font-size:24px}p,li{max-width:865px;overflow-wrap:anywhere}.lead p{font-size:20px;line-height:1.5;margin:0 0 18px}.lead p:last-child{font-size:15px;color:#575c6c}.num{font:600 13px ui-monospace,monospace;color:#c72329;letter-spacing:.07em}.table{margin:20px 0 24px;border:1px solid #dddfe5;border-radius:14px;overflow:auto;background:white}table{border-collapse:collapse;font-size:15px;line-height:1.45;width:100%;text-align:left}th,td{padding:16px;vertical-align:top;min-width:145px}table.matrix{table-layout:fixed;min-width:1040px}th{background:#181b27;color:white;font-size:14px;font-weight:540}td:first-child{font-weight:560;color:#12172a}td{border-bottom:1px solid #e6e8ed}tr:last-child td{border:0}.matrix th:first-child{width:15%}.matrix td,.matrix th{padding:15px 12px}.matrix td:first-child{position:sticky;left:0;background:#fdfdfd;box-shadow:1px 0 0 #e7e8ee}.matrix td:nth-child(4){background:#fff6f3}button,summary{cursor:pointer}button{border:1px solid #d7d9de;background:white;border-radius:30px;font:inherit;font-size:14px;padding:8px 16px}button[aria-pressed=true]{background:#c52629;color:white;border-color:#c52629}#filters{display:flex;gap:8px;flex-wrap:wrap}blockquote{margin:24px 0 10px;padding:18px 22px;border-left:3px solid #d7262e;background:white;font-size:19px}blockquote p{margin:0}pre{padding:18px;background:#191c27;color:#f0f3ff;border-radius:12px;font-size:14px;overflow:auto}#code{scroll-margin-top:80px;margin:20px 0}main{padding-bottom:72px}hr{border:0;border-top:1px solid #dfe1e8;margin:30px 0}#s6 td{height:60px}
+@media(max-width:700px){body{font-size:16px}header>div{padding:24px 0 30px}.top{margin-bottom:26px}.top svg{width:110px}.lead p,header p{font-size:17px}table.matrix{min-width:900px}th,td{font-size:14px;padding:12px;min-width:118px}#filters button{padding:7px 12px}nav div{gap:17px}section{padding-top:26px}.matrix th:first-child{width:13%}.matrix td:first-child{overflow-wrap:anywhere}}
+@media print{body{font-size:10pt;background:white}nav,.top,#filters,details{display:none}header,header p{color:black;background:white}header>div{padding:0}h1{font-size:24pt}h2{font-size:18pt}table.matrix,table{min-width:0;width:100%;table-layout:fixed}td,th,.matrix td,.matrix th{font-size:8pt;min-width:0;padding:5pt;overflow-wrap:anywhere}th{color:black}.table{overflow:visible}tr,blockquote{break-inside:avoid}tr[hidden]{display:table-row}#s6{break-before:page}}
+
+h1{font-size:clamp(35px,4.6vw,57px)}h2{font-size:clamp(25px,3vw,34px)}section{padding:22px 0 18px}.columns{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}
+.columns button{border-radius:14px;text-align:left;padding:20px;line-height:1.55}.columns b{display:block;font-size:23px;margin-bottom:8px;letter-spacing:-.03em}.columns span{display:block;font-weight:600;margin-bottom:8px;color:#b11b25}.columns [aria-pressed=true] span{color:white}
+#case{border-radius:14px;padding:20px 24px;background:#191c27;color:white}#case strong{color:#ff9489}
+@media(max-width:700px){.columns{grid-template-columns:1fr}.columns button{padding:15px}.columns b{font-size:18px}}
+@media print{.columns button{display:block;color:black;background:white}#case{color:black;background:white}}
+</style></head>
+<body><header><div><div class="top"><svg width="146" height="21" viewBox="0 0 146 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M4.95404 19.911H0V0.280437H15.275V4.20656H4.95404V8.83378H13.0732V12.7599H4.95404V19.911ZM27.385 19.911H17.4768V15.9849H19.9539V4.20656H17.4768V0.280437H27.385V4.20656H24.9079V15.9849H27.385V19.911ZM30.9607 0.280437H42.5202C44.4468 0.280437 45.8415 0.729137 46.7036 1.62654C47.5843 2.50524 48.0247 3.92613 48.0247 5.8892V8.41314C48.0247 9.96491 47.7679 11.1708 47.254 12.0307C46.7588 12.8908 45.9603 13.461 44.8596 13.7415L48.3001 19.911H42.933L39.768 14.0218H35.9148V19.911H30.9607V0.280437ZM43.0706 5.8892C43.0706 4.76743 42.5202 4.20656 41.4193 4.20656H35.9148V10.0957H41.4193C42.5202 10.0957 43.0706 9.53486 43.0706 8.41314V5.8892ZM67.1454 19.911H51.8702V0.280437H67.1454V4.20656H56.8244V7.99245H64.9435V11.9186H56.8244V15.9849H67.1454V19.911ZM85.304 19.6306C81.2118 20.0046 77.8181 20.1915 75.1206 20.1915C73.3225 20.1915 72.0014 19.7615 71.1572 18.9015C70.3134 18.0415 69.8913 16.6954 69.8913 14.8632V5.8892C69.8913 3.92613 70.3226 2.50524 71.1846 1.62654C72.0653 0.729137 73.4692 0.280437 75.396 0.280437H85.304V4.20656H76.497C75.396 4.20656 74.8456 4.76743 74.8456 5.8892V14.8632C74.8456 15.2932 74.9643 15.639 75.2032 15.9008C75.4595 16.1438 75.7811 16.2654 76.1667 16.2654C76.5518 16.2654 76.9734 16.2654 77.4325 16.2654C77.8912 16.2467 78.3686 16.228 78.8638 16.2093C79.3589 16.1906 79.8546 16.1719 80.3498 16.1532C80.8637 16.1345 81.5147 16.0971 82.3041 16.041C83.1108 15.9849 84.1113 15.9195 85.304 15.8447V19.6306ZM100.995 5.60876C100.995 4.487 100.444 3.92613 99.3435 3.92613H94.6647C93.5638 3.92613 93.0133 4.487 93.0133 5.60876V14.5827C93.0133 15.7045 93.5638 16.2654 94.6647 16.2654H99.3435C100.444 16.2654 100.995 15.7045 100.995 14.5827V5.60876ZM105.949 14.5827C105.949 16.5458 105.508 17.976 104.628 18.8734C103.766 19.7522 102.371 20.1915 100.444 20.1915H93.5638C91.6369 20.1915 90.2336 19.7522 89.3528 18.8734C88.4908 17.976 88.0591 16.5458 88.0591 14.5827V5.60876C88.0591 3.64569 88.4908 2.22481 89.3528 1.3461C90.2336 0.448699 91.6369 0 93.5638 0H100.444C102.371 0 103.766 0.448699 104.628 1.3461C105.508 2.22481 105.949 3.64569 105.949 5.60876V14.5827ZM120.549 0.280437C122.623 0.280437 124.191 0.831962 125.255 1.93502C126.338 3.01937 126.879 4.61787 126.879 6.73048V13.461C126.879 15.5737 126.338 17.1815 125.255 18.2845C124.191 19.3688 122.623 19.911 120.549 19.911H109.815V0.280437H120.549ZM121.925 6.73048C121.925 5.04787 121.099 4.20656 119.448 4.20656H114.769V15.9849H119.448C121.099 15.9849 121.925 15.1436 121.925 13.461V6.73048ZM146 19.911H130.725V0.280437H146V4.20656H135.679V7.99245H143.798V11.9186H135.679V15.9849H146V19.911Z" fill="white"/>
+</svg>
+<span>Методика отбора · 16 декабря 2026</span></div><h1>Как Firecode проверяет инженеров до отправки резюме</h1><p><strong>Сначала выясняем, за какую часть проекта будет отвечать специалист. Затем проверяем его личный опыт и разбираем задачу с профильным экспертом. Заказчик проводит своё интервью и решает, кого подключить.</strong></p></div></header>
+<nav><div><a href="#p0">До выхода</a><a href="#p1">Роли</a><a href="#p2">Разбор заявки</a><a href="#p3">Приёмка</a><a href="#p4">Проекты</a></div></nav><main><div class="lead">
+<p>В первой части мы собрали порядок работы, описанный на сайте Firecode. Во второй показываем, как применить его к подбору Java-разработчика. Это учебный пример. Вопросы, бланк и порядок сверки после выхода можно адаптировать к проекту.</p>
+</div><section id="p0"><h2>01 · Что происходит до выхода специалиста</h2><div class="table"><table>
+<thead>
+<tr>
+<th>Этап</th>
+<th>Что делает Firecode</th>
+<th>Что может проверить заказчик</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Заявка</td>
+<td>Уточняем задачу, версии технологий, срок и загрузку. Для команды согласуем состав и ближайший результат</td>
+<td>Какую задачу инженер возьмёт первой, кто принимает работу и что инженер должен решить самостоятельно</td>
+</tr>
+<tr>
+<td>Первый этап отбора</td>
+<td>Сверяем опыт на похожих проектах, личный вклад и доступность специалиста</td>
+<td>Что именно сделал кандидат, за что отвечала остальная команда и когда он может подключиться</td>
+</tr>
+<tr>
+<td>Второй этап отбора</td>
+<td>Эксперт по нужному стеку разбирает задачи проекта. Оцениваем самостоятельность и взаимодействие с коллегами</td>
+<td>Какой опыт относится именно к вашей задаче, что полезно углубить на интервью</td>
+</tr>
+<tr>
+<td>Интервью заказчика</td>
+<td>Показываем профиль специалиста. Выбираете, с кем обсудить пример из вашего продукта</td>
+<td>Решение, его ограничения и ответы на уточнения вашего техлида</td>
+</tr>
+<tr>
+<td>Старт</td>
+<td>После подтверждения кандидата согласуем дату, доступы и условия работы. Аккаунт-менеджер остаётся на связи</td>
+<td>К кому обратиться по загрузке, передаче дел и замене</td>
+</tr>
+</tbody>
+</table></div>
+<p>Первые резюме по типовым запросам обычно готовы за день, по сложным — за два-три. День выхода зависит от интервью, доступности человека и готовности проекта. Источники — <a href="https://firecode.ru/outstaffing">порядок отбора</a>, <a href="https://firecode.ru/team">профили и интервью</a>, <a href="https://firecode.ru/teams">подключение команды</a>.</p>
+</section><section id="p1"><h2>02 · Что меняется в зависимости от роли</h2><p>Во второй колонке — предмет проверки по материалам Firecode. В третьей — примеры вопросов, которые заказчик может задать на своём интервью.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Специалист</th>
+<th>Что разбирает профильный эксперт</th>
+<th>Вопрос для интервью</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://firecode.ru/services/autstaffing-java-razrabotchikov-i-komand">Java-разработчик</a></td>
+<td>Версии Java и Spring, близкие задачи, самостоятельность, ревью</td>
+<td>После выпуска обработчик повторно получил сообщение. Как вы докажете, что остаток товара изменился один раз?</td>
+</tr>
+<tr>
+<td><a href="https://firecode.ru/outstaffing-qa">Инженер QA</a></td>
+<td>Общая практика тестирования, затем стек и сценарии конкретного продукта</td>
+<td>В кабинете покупателя виден один заказ. Что вы проверите, чтобы исключить повторное списание со склада?</td>
+</tr>
+<tr>
+<td><a href="https://firecode.ru/devops">DevOps-инженер</a></td>
+<td>Выпуск изменений, возврат версии и эксплуатация существующих сред</td>
+<td>Схема данных уже изменилась. Как до релиза проверить, сможет ли прежняя версия приложения продолжить работу?</td>
+</tr>
+</tbody>
+</table></div>
+</section><section id="p2"><h2>03 · Разбор одной заявки</h2><p><strong>Учебная заявка.</strong> Интернет-магазину нужен Senior Java-разработчик. После подтверждения заказа складской сервис уменьшает остаток товара. Иногда одно сообщение приходит повторно. Инженеру предстоит отвечать за обработчик и договориться с соседней командой о правилах повтора.</p>
+<p><strong>Обязательное условие.</strong> Специалист должен самостоятельно разобрать сбой между сохранением данных и подтверждением сообщения. Опыт работы с конкретной системой мониторинга можно добрать при подключении.</p>
+<h3>Шаг 1. Проверяем, за что отвечал человек</h3>
+<p>«Мы переводили сервисы на Kafka» — повод уточнить границы вклада. Попросите нарисовать один путь сообщения и отметить три вещи.</p>
+<ul>
+<li>Где именно кандидат менял код и кто согласовал контракт события?</li>
+<li>Какой отказ он воспроизвёл лично и что увидел в данных?</li>
+<li>Какое замечание на ревью заставило изменить первое решение?</li>
+</ul>
+<p>Если кандидат отвечал за выпуск сервиса, это полезный опыт. Ответственность за корректность обработки сообщений стоит проверить отдельной задачей. Для разговора достаточно условной схемы без клиентских данных.</p>
+<h3>Шаг 2. Меняем одно условие</h3>
+<p>На складе 10 единиц товара. Приходит событие A о продаже двух единиц. После записи нового остатка обработчик останавливается, не успев подтвердить получение. После запуска приходит то же событие A. Затем приходит новая независимая продажа B ещё двух единиц.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Проверка</th>
+<th>Ожидаемый результат</th>
+<th>Что попросить объяснить</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Первая доставка A</td>
+<td>Остаток 8</td>
+<td>Где зафиксирована связь операции с изменением остатка?</td>
+</tr>
+<tr>
+<td>Повтор A после перезапуска</td>
+<td>Остаток 8</td>
+<td>Что переживёт перезапуск процесса?</td>
+</tr>
+<tr>
+<td>Два обработчика одновременно получают A при исходном остатке 10</td>
+<td>Остаток 8</td>
+<td>Где исключено двойное применение при гонке?</td>
+</tr>
+<tr>
+<td>После A приходит B с тем же товаром и количеством</td>
+<td>Остаток 6</td>
+<td>Чем новая продажа отличается от повтора?</td>
+</tr>
+<tr>
+<td>Тот же ключ A пришёл с количеством 3 вместо 2</td>
+<td>В этом примере остаток остаётся 8, расхождение требует разбора</td>
+<td>Кто увидит конфликт и решит, какой документ верен?</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Один из вариантов решения.</strong> Если журнал обработанных операций и остатки находятся в одной транзакционной базе, можно записывать уникальный идентификатор операции вместе с изменением остатка в одной транзакции. При повторе сверять содержимое, при конфликте передавать его на разбор. Подтверждать сообщение после фиксации изменений. Если списание выполняет отдельная внешняя система, локальная транзакция её не охватывает. Попросите кандидата предложить способ сверки с ней.</p>
+<h3 id="practice" style="scroll-margin-top:80px">Проверьте себя на трёх ответах</h3><noscript>Для выбора ответов включите JavaScript или <a href="https://github.com/firecode-ru/it-outstaffing-kit/blob/main/technical-selection.md">откройте разбор на GitHub</a>.</noscript><p>Выберите реплику кандидата, чтобы увидеть следующий вопрос технического эксперта. Ответы придуманы для разбора.</p>
+<div class="columns"><button aria-pressed="true"><span>Вариант А</span><b>Храню ключ в памяти</b>При повторном сообщении проверяю, есть ли его идентификатор в моём списке.</button>
+<button aria-pressed="false"><span>Вариант Б</span><b>Сначала списываю товар</b>После изменения остатка отдельным запросом сохраняю ключ в базе.</button>
+<button aria-pressed="false"><span>Вариант В</span><b>Одна транзакция</b>Связываю уникальную запись об операции с изменением остатка в одной базе.</button></div><div id="case" aria-live="polite"></div>
+<script>
+const answers=[
+'<strong>Следующий вопрос</strong> · Что произойдёт при перезапуске или передаче сообщения другому экземпляру сервиса?<p>Локальный список потеряется или будет недоступен. Попросите показать, где хранится история после сбоя и как разные обработчики согласуют запись.</p>',
+'<strong>Следующий вопрос</strong> · Что будет, если сервис остановится между двумя записями?<p>Остаток уже уменьшился, а ключа ещё нет. После повтора вместо восьми единиц может остаться шесть. Попросите воспроизвести это окно сбоя.</p>',
+'<strong>Следующий вопрос</strong> · Что изменится, если списание выполняет внешний склад?<p>Ответ покрывает случай одной базы. Для отдельной системы попросите описать договорённость о ключе операции, проверку статуса и действия при неизвестном результате.</p>']
+const options=[...document.querySelectorAll('.columns button')]
+function select(i){options.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));document.querySelector('#case').innerHTML=answers[i]}
+options.forEach((b,i)=>b.onclick=()=>select(i));select(0)
+</script><h3>Шаг 3. Сравниваем два заключения</h3>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Слабое обоснование</th>
+<th>Что помогает принять решение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>«Senior, знает Java, Spring и Kafka, подходит»</td>
+<td>«Сам показал, почему после перезапуска товар может списаться дважды. Предложил совместную запись ключа и остатка. Сценарий с двумя обработчиками разобрал после подсказки. Взаимодействие с внешним складом не проверяли»</td>
+</tr>
+</tbody>
+</table></div>
+<p>Если самостоятельная работа с параллельной обработкой обязательна, попросите специалиста без подсказки разобрать аналогичный случай на другой операции. До повторной проверки сохраняйте этот вопрос открытым. Средний балл по остальным навыкам не заменяет проверку ключевого требования.</p>
+</section><section id="p3"><h2>04 · Как связать интервью с первой принятой задачей</h2><p>Ниже — предлагаемый бланк для заказчика и техлида. Уточните, кто проверяет код и кто принимает результат. В формате <a href="https://firecode.ru/teams">выделенной команды</a> тимлид организует ревью, а заказчик задаёт приоритеты и принимает работу. При подключении отдельного инженера порядок ревью зависит от вашей команды.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Момент</th>
+<th>Что сохранить</th>
+<th>Пример для склада</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>До интервью</td>
+<td>Обязательное условие, допустимую помощь и границы ответственности</td>
+<td>Самостоятельно обеспечивает корректность повторов внутри сервиса. Контракт с внешним складом обсуждает с его владельцем</td>
+</tr>
+<tr>
+<td>После интервью</td>
+<td>Наблюдение, подсказку и открытый вопрос</td>
+<td>Разобрал перезапуск. Гонку двух обработчиков нужно проверить дополнительно</td>
+</tr>
+<tr>
+<td>На первом ревью</td>
+<td>Проверку, которая выявляла дефект до изменения и проходит после него</td>
+<td>Две обработки одного события уменьшают остаток ровно один раз</td>
+</tr>
+<tr>
+<td>На первой приёмке</td>
+<td>Что подтвердил заказчик, где потребовалась помощь и кто закроет остаточный риск</td>
+<td>Повтор продажи A и новая продажа B проходят проверку. Сверка с внешним складом ожидает отдельного стенда</td>
+</tr>
+</tbody>
+</table></div>
+<p>При расхождении ожиданий сначала проверьте постановку задачи, доступы и объём помощи. Если остаётся пробел в навыках, договоритесь о повторной проверке или обсудите с аккаунт-менеджером изменение состава и передачу работы.</p>
+<p><a href="https://github.com/firecode-ru/it-outstaffing-kit/blob/main/engineering-review/scorecard.md">Бланк для двух проверок</a> · <a href="https://github.com/firecode-ru/it-outstaffing-kit/blob/main/engineering-review/README.md">Матрица компетенций и отдельный пример с двойным заказом</a></p>
+</section><section id="p4"><h2>05 · Какие результаты можно проверить у Firecode</h2><p><strong><a href="https://firecode.ru/cases/iddis-store">IDDIS</a>.</strong> В описании проекта указан вклад DevOps-инженера Firecode в перенос репозиториев и автоматизацию сборок. Команда получила раздельные среды для разработки, проверки и эксплуатации. На интервью по похожей задаче попросите показать, как проследить путь проверенной сборки до выпуска.</p>
+<p><strong><a href="https://firecode.ru/cases/komus">Комус</a>.</strong> Инженер Firecode переносил GitLab и его раннеры в ЦОД, описывал инфраструктуру в Terraform и восстанавливал кластер Vault. Для похожего проекта попросите объяснить, по каким данным команда проверяет полноту восстановления.</p>
+<p>Это опубликованные самой Firecode описания работ. Они иллюстрируют опыт DevOps. Задача о складских остатках создана для интервью и не описывает событие у этих заказчиков.</p>
+<p><a href="https://firecode.ru/outstaffing">Условия работы</a> · <a href="https://firecode.ru/pricing">Почасовые ставки</a> · <a href="https://firecode-ru.github.io/dev-team-cost-calculator/">Калькулятор команды</a></p>
+</section><p><a href="https://github.com/firecode-ru/it-outstaffing-kit/blob/main/technical-selection.md">Методика на GitHub</a> · <a href="https://github.com/firecode-ru/it-outstaffing-kit/releases/latest/download/technical-selection.html">Скачать HTML</a> · <a href="https://github.com/firecode-ru/it-outstaffing-kit">IT Outstaffing Kit</a></p></main></body></html>

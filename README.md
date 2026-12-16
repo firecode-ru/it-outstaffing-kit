@@ -2,6 +2,8 @@
 
 **[Скачать калькулятор ↓](https://github.com/firecode-ru/it-outstaffing-kit/releases/latest/download/compare.html)**　·　[Шаблон заявки](brief.md)　·　[Вопросы для интервью](interview.md)　·　[Пример CSV](example.csv)
 
+**[Как Firecode проверяет инженеров до отправки резюме](technical-selection.md)**　·　[Разбор интервью Senior Java онлайн](https://firecode-ru.github.io/it-outstaffing-kit/#practice)
+
 **[Матрица компетенций по пяти ролям и грейдам →](engineering-review/README.md)**　·　[Бланк оценки](engineering-review/scorecard.md)　·　[Семь проверок на Python](engineering-review/orders.py)
 
 Набор инструментов от [Firecode](https://firecode.ru/company) для тех, кто выбирает специалистов в продуктовую команду. Поможет поставить одинаковую задачу нескольким подрядчикам, сравнить стоимость и проверить кандидатов.

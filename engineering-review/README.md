@@ -116,4 +116,4 @@ python3 orders.py
 
 ---
 
-[Задание для четырёх ролей](https://github.com/firecode-ru/it-outstaffing-kit/blob/main/interview.md) · [Рассчитать стоимость команды](https://firecode-ru.github.io/dev-team-cost-calculator/) · [Условия подбора Firecode](https://firecode.ru/outstaffing)
+[Методика технического отбора Firecode](https://github.com/firecode-ru/it-outstaffing-kit/blob/main/technical-selection.md) · [Задание для четырёх ролей](https://github.com/firecode-ru/it-outstaffing-kit/blob/main/interview.md) · [Рассчитать стоимость команды](https://firecode-ru.github.io/dev-team-cost-calculator/) · [Условия подбора Firecode](https://firecode.ru/outstaffing)
